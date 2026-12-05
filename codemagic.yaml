@@ -17,12 +17,28 @@ workflows:
           npx cap sync android
           mkdir -p android/app/src/main/assets/public
           cp -r www/* android/app/src/main/assets/public/
-      - name: Enable cleartext traffic in AndroidManifest
+      - name: Force local file loading in MainActivity
         script: |
-          MANIFEST="android/app/src/main/AndroidManifest.xml"
-          if ! grep -q "usesCleartextTraffic" "$MANIFEST"; then
-            sed -i.bak 's/<application/<application android:usesCleartextTraffic="true"/g' "$MANIFEST"
-          fi
+          MAIN_ACT=$(find android/app/src/main/java -name "MainActivity.java")
+          cat << 'EOF' > "$MAIN_ACT"
+          package com.deutschpro.app;
+
+          import android.os.Bundle;
+          import android.webkit.WebSettings;
+          import com.getcapacitor.BridgeActivity;
+
+          public class MainActivity extends BridgeActivity {
+              @Override
+              public void onCreate(Bundle savedInstanceState) {
+                  super.onCreate(savedInstanceState);
+                  WebSettings settings = this.bridge.getWebView().getSettings();
+                  settings.setAllowFileAccess(true);
+                  settings.setAllowFileAccessFromFileURLs(true);
+                  settings.setAllowUniversalAccessFromFileURLs(true);
+                  this.bridge.getWebView().loadUrl("file:///android_asset/public/index.html");
+              }
+          }
+          EOF
       - name: Build Debug APK
         script: |
           cd android
