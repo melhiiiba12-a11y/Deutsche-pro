@@ -2,7 +2,11 @@
   "appId": "com.deutschpro.app",
   "appName": "DeutschPro",
   "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  },
   "server": {
-    "androidScheme": "http"
+    "androidScheme": "https",
+    "cleartext": true
   }
 }
