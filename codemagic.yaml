@@ -17,6 +17,12 @@ workflows:
           npx cap sync android
           mkdir -p android/app/src/main/assets/public
           cp -r www/* android/app/src/main/assets/public/
+      - name: Enable cleartext traffic in AndroidManifest
+        script: |
+          MANIFEST="android/app/src/main/AndroidManifest.xml"
+          if ! grep -q "usesCleartextTraffic" "$MANIFEST"; then
+            sed -i.bak 's/<application/<application android:usesCleartextTraffic="true"/g' "$MANIFEST"
+          fi
       - name: Build Debug APK
         script: |
           cd android
