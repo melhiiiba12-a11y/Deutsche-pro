@@ -9,12 +9,14 @@ workflows:
       - name: Install dependencies
         script: |
           npm install
-      - name: Add Android platform if missing
+      - name: Add Android platform and sync web assets
         script: |
           if [ ! -d "android" ]; then
             npx cap add android
           fi
           npx cap sync android
+          mkdir -p android/app/src/main/assets/public
+          cp -r www/* android/app/src/main/assets/public/
       - name: Build Debug APK
         script: |
           cd android
