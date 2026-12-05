@@ -1,0 +1,15 @@
+{
+  "name": "deutschpro",
+  "version": "1.0.0",
+  "description": "DeutschPro German Learning App A1-B1",
+  "scripts": {
+    "build": "echo 'DeutschPro web files ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.0.0"
+  }
+}
