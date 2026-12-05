@@ -48,17 +48,45 @@ window.DEUTSCHPRO_DATA = {
         ar: "نسب الأشياء للأشخاص مع مراعاة جنس الاسم وحالة Akkusativ",
         explanation:
           "تأخذ صفات الملكية نفس نهاية ein/eine: mein Bruder (أخي)، meine Schwester (أختي)، mein Kind (طفلي). وفي حالة Akkusativ للمذكر تصبح meinen: Ich rufe meinen Freund an."
+      },
+      {
+        de: "09. Zeitliche Präpositionen A1: am, um, im (حروف الجر الزمنية الأساسية)",
+        ar: "متى نستخدم am مع الأيام، um مع الساعات، و im مع الشهور والفصول؟",
+        explanation:
+          "نستخدم am مع أيام الأسبوع وأجزاء اليوم (außer der Nacht): am Montag, am Morgen. نستخدم um مع الساعات المحددة: um 8 Uhr. نستخدم im مع الشهور والفصول: im Juli, im Winter."
+      },
+      {
+        de: "10. Alltag & Verben des Alltags (أفعال الحياة اليومية البسيطة)",
+        ar: "أفعال مثل frühstücken, einkaufen, schlafen, sprechen, reisen",
+        explanation:
+          "بعض الأفعال تتغير حركتها الصوتية مع du و er/sie/es في المضارع، مثل: sprechen -> du sprichst, er spricht؛ fahren -> du fährst, er fährt؛ schlafen -> du schläfst, er schläft."
+      },
+      {
+        de: "11. Personalpronomen im Akkusativ (الضمائر الشخصية في حالة Akkusativ)",
+        ar: "mich, dich, ihn, sie, es, uns, euch, sie/Sie في الجملة اليومية",
+        explanation:
+          "عندما يكون الضمير مفعولاً به مباشراً في Akkusativ: ich -> mich، du -> dich، er -> ihn، sie -> sie، es -> es، wir -> uns، ihr -> euch، sie/Sie -> sie/Sie. مثال: Siehst du mich? — Ja, ich sehe dich."
+      },
+      {
+        de: "12. Welcher / Welche / Welches & Wie viel / Wie viele (أدوات التحديد والسؤال)",
+        ar: "السؤال عن الاختيار بين عدة أشياء وعن الكمية والعدد",
+        explanation:
+          "نستخدم welcher (مذكر)، welche (مؤنث أو جمع)، welches (محايد) للسؤال عن أي شيء محدد: Welchen Bus nimmst du? ونستخدم wie viel مع غير المعدود (Wie viel Wasser?) و wie viele مع المعدود الجمع (Wie viele Geschwister hast du?)."
       }
     ],
     vocabulary: [
       { de: "Guten Morgen / Guten Tag / Guten Abend / Gute Nacht", ar: "صباح الخير / نهارك سعيد / مساء الخير / ليلة سعيدة" },
-      { de: "Wie geht es Ihnen? / Mir geht es gut, danke.", ar: "كيف حال حال حضرتك؟ / أنا بخير، شكراً." },
+      { de: "Wie geht es Ihnen? / Mir geht es gut, danke.", ar: "كيف حال حضرتك؟ / أنا بخير، شكراً." },
       { de: "Ich komme aus ... und spreche ein bisschen Deutsch.", ar: "أنا من ... وأتحدث القليل من الألمانية." },
       { de: "der Supermarkt / die Bäckerei / die Apotheke", ar: "السوبرماركت / المخبز / الصيدلية" },
       { de: "der Zug / die Straßenbahn / das Fahrrad / zu Fuß", ar: "القطار / الترام / الدراجة / سيراً على الأقدام" },
       { de: "früh / spät / pünktlich / manchmal / immer / nie", ar: "باكراً / متأخراً / في الموعد / أحياناً / دائماً / أبداً" },
       { de: "die Familie: die Eltern, der Bruder, die Schwester, das Kind", ar: "العائلة: الوالدان، الأخ، الأخت، الطفل" },
-      { de: "das Frühstück / das Mittagessen / das Abendessen", ar: "الفطور / الغداء / العشاء" }
+      { de: "das Frühstück / das Mittagessen / das Abendessen", ar: "الفطور / الغداء / العشاء" },
+      { de: "der Preis / teuer / billig / günstig / bezahlen", ar: "السعر / غالٍ / رخيص / مناسب / يدفع" },
+      { de: "links / rechts / geradeaus / neben / gegenüber", ar: "يسار / يمين / مباشرة للأمام / بجانب / مقابل" },
+      { de: "das Wetter: sonnig, regnerisch, kalt, warm, windig", ar: "الطقس: مشمس، ممطر، بارد، دافئ، عاصف" },
+      { de: "die Hobbys: lesen, kochen, Sport treiben, Musik hören, reisen", ar: "الهوايات: القراءة، الطبخ، ممارسة الرياضة، الاستماع للموسيقى، السفر" }
     ],
     dialogues: [
       {
@@ -80,6 +108,25 @@ window.DEUTSCHPRO_DATA = {
           { speaker: "Samira", de: "Ist die Küche schon eingerichtet?", ar: "هل المطبخ مجهز بالفعل؟" },
           { speaker: "Makler", de: "Ja, mit Herd, Kühlschrank und Waschmaschine.", ar: "نعم، مع موقد وثلاجة وغسالة." }
         ]
+      },
+      {
+        de: "Nach dem Weg fragen in der Stadt",
+        ar: "السؤال عن الاتجاه في المدينة",
+        lines: [
+          { speaker: "Youssef", de: "Entschuldigung, wo ist hier bitte die nächste Post?", ar: "عذراً، أين يقع أقرب مكتب بريد هنا من فضلك؟" },
+          { speaker: "Passantin", de: "Gehen Sie hier geradeaus und dann die zweite Straße links.", ar: "اذهب من هنا للأمام ثم خذ الشارع الثاني يساراً." },
+          { speaker: "Youssef", de: "Ist das weit zu Fuß?", ar: "هل ذلك بعيد سيراً على الأقدام؟" },
+          { speaker: "Passantin", de: "Nein, nur etwa fünf Minuten.", ar: "لا، حوالي خمس دقائق فقط." }
+        ]
+      },
+      {
+        de: "Im Sprachkurs — Hausaufgaben und Prüfung",
+        ar: "في دورة اللغة — الواجبات والامتحان",
+        lines: [
+          { speaker: "Rami", de: "Hast du die Übungen für heute gemacht?", ar: "هل أنجزت تمارين اليوم؟" },
+          { speaker: "Hana", de: "Ja, aber die letzte Aufgabe war ein bisschen schwer.", ar: "نعم، لكن التمرين الأخير كان صعباً بعض الشيء." },
+          { speaker: "Rami", de: "Wollen wir sie zusammen vor dem Unterricht vergleichen?", ar: "هل نراجعها معاً قبل الدرس؟" }
+        ]
       }
     ],
     stories: [
@@ -92,12 +139,24 @@ window.DEUTSCHPRO_DATA = {
         de: "Ein ruhiger Sonntag zu Hause",
         ar: "يوم أحد هادئ في المنزل",
         text: "Am Sonntag schläft Lena bis neun Uhr. Danach trinkt sie Kaffee und liest ein Buch. Am Nachmittag telefoniert sie mit ihrer Mutter und geht eine Stunde spazieren. Abends bereitet sie ihre Tasche für die Arbeit vor."
+      },
+      {
+        de: "Im Restaurant mit Freunden",
+        ar: "في المطعم مع الأصدقاء",
+        text: "Am Freitagabend treffen sich Amir, Salma und Jonas in einem kleinen Restaurant. Sie bestellen Suppe, Reis mit Gemüse und Limonade. Das Essen schmeckt allen sehr gut, und sie unterhalten sich lange über ihre Pläne."
+      },
+      {
+        de: "Regen am Nachmittag",
+        ar: "مطر في فترة بعد الظهر",
+        text: "Heute regnet es in der Stadt. Farid nimmt seinen Regenschirm und fährt mit dem Bus zur Bibliothek. Dort lernt er zwei Stunden lang neue Wörter und hört deutsche Audio Texte."
       }
     ],
     events: [
       { de: "Montag 08:30: Arbeitsbeginn im Büro.", ar: "الاثنين 08:30: بداية العمل في المكتب." },
       { de: "Mittwoch 18:00: Sprachcafé und Konversation.", ar: "الأربعاء 18:00: مقهى اللغة ومحادثة." },
-      { de: "Samstag 11:00: Einkauf für die Woche.", ar: "السبت 11:00: تسوق للأسبوع." }
+      { de: "Samstag 11:00: Einkauf für die Woche.", ar: "السبت 11:00: تسوق للأسبوع." },
+      { de: "Sonntag 10:00: Frühstück und Wortschatz wiederholen.", ar: "الأحد 10:00: فطور ومراجعة المفردات." },
+      { de: "Freitag 16:30: Spaziergang im Park bei gutem Wetter.", ar: "الجمعة 16:30: نزهة في الحديقة عندما يكون الطقس جيداً." }
     ],
     exercises: [
       {
@@ -116,6 +175,18 @@ window.DEUTSCHPRO_DATA = {
         de: "Negation: 'Ich habe ___ Hunger.'",
         ar: "انفِ الاسم النكرة بشكل صحيح",
         options: ["nicht", "kein", "keine"],
+        answer: 1
+      },
+      {
+        de: "Zeitliche Präposition: 'Der Kurs beginnt ___ Montag.'",
+        ar: "اختر حرف الجر الزمني المناسب ليوم الأسبوع",
+        options: ["im", "um", "am"],
+        answer: 2
+      },
+      {
+        de: "Personalpronomen Akkusativ: 'Kannst du ___ bitte helfen?'",
+        ar: "اختر الضمير المناسب للمتكلم في Akkusativ",
+        options: ["ich", "mich", "mir"],
         answer: 1
       }
     ]
@@ -164,13 +235,39 @@ window.DEUTSCHPRO_DATA = {
         ar: "صياغة الصفات المقارنة (schneller als) وصيغة التفضيل (am schnellsten)",
         explanation:
           "المقارنة: صفة + -er + als (Berlin ist größer als Bonn). التساوي: so + صفة + wie (Er ist so alt wie ich). التفضيل: am + صفة + -sten (Das ist am teuersten). بعض الصفات تأخذ Umlaut مثل groß -> größer -> am größten."
+      },
+      {
+        de: "08. Reflexive Verben mit sich (الأفعال الانعكاسية مع الضمير sich)",
+        ar: "أفعال مثل sich freuen, sich erinnern, sich beeilen, sich setzen",
+        explanation:
+          "الفعل الانعكاسي يعود أثره على الفاعل نفسه: ich freue mich، du freust dich، er/sie/es freut sich، wir freuen uns، ihr freut euch، sie/Sie freuen sich. إذا وُجد مفعول به في Akkusativ قد يتحول ضمير الانعكاس إلى Dativ (مثل: ich wasche mir die Hände)."
+      },
+      {
+        de: "09. Plusquamperfekt (الماضي الأسبق مع hatte أو war + Partizip II)",
+        ar: "التعبير عن حدث وقع قبل حدث آخر في الماضي باستخدام nachdem أو bevor",
+        explanation:
+          "نستخدم Plusquamperfekt لبيان أن فعلاً حدث أولاً قبل فعل آخر في الماضي: Nachdem er das Formular ausgefüllt hatte, schickte er es ab."
+      },
+      {
+        de: "10. Finalsätze: damit & um ... zu + Infinitiv (الجمل الغائية والهدف)",
+        ar: "التعبير عن الهدف أو الغاية (لكي / من أجل أن)",
+        explanation:
+          "إذا كان الفاعل نفسه في الجملتين نستخدم غالباً um ... zu + Infinitiv: Ich lerne jeden Tag, um fließend Deutsch zu sprechen. وإذا اختلف الفاعل أو أردنا جملة فرعية كاملة نستخدم damit: Ich erkläre es dir, damit du es verstehst."
+      },
+      {
+        de: "11. Wichtige Präpositionen: wegen, trotz, seit, während (حروف الجر السببية والزمانية)",
+        ar: "بسبب، رغم، منذ، وأثناء في الجمل اليومية",
+        explanation:
+          "seit يدل على حدث بدأ في الماضي وما زال مستمراً حتى الآن (مع المضارع و Dativ): Ich wohne seit zwei Jahren hier. während يدل على التزامن أثناء فترة زمنية. wegen يدل على السبب و trotz يدل على التناقض."
       }
     ],
     vocabulary: [
       { de: "die Gesundheit: der Arzt, das Medikament, die Apotheke, sich erholen", ar: "الصحة: الطبيب، الدواء، الصيدلية، يتعافى" },
       { de: "der Beruf: die Ausbildung, der Kollege, die Überstunden, kündigen", ar: "المهنة: التدريب المهني، الزميل، ساعات إضافية، يستقيل" },
       { de: "Verkehr & Reisen: die Verspätung, der Anschluss, der Koffer, buchen", ar: "النقل والسفر: التأخير، قطار المتابعة، الحقيبة، يحجز" },
-      { de: "Gefühle: zufrieden, enttäuscht, nervös, stolz, aufgeregt", ar: "المشاعر: راضٍ، خائب الأمل، متوتر، فخور، متحمس" }
+      { de: "Gefühle: zufrieden, enttäuscht, nervös, stolz, aufgeregt", ar: "المشاعر: راضٍ، خائب الأمل، متوتر، فخور، متحمس" },
+      { de: "Wohnen & Haushalt: die Nebenkosten, der Vertrag, reparieren, aufräumen", ar: "السكن والمنزل: التكاليف الإضافية، العقد، يصلح، يرتب" },
+      { de: "Kommunikation: vereinbaren, verschieben, absagen, bestätigen", ar: "التواصل والمواعيد: يتفق على موعد، يؤجل، يلغي، يؤكد" }
     ],
     dialogues: [
       {
@@ -182,6 +279,24 @@ window.DEUTSCHPRO_DATA = {
           { speaker: "Fahrgast", de: "Gilt mein Ticket dafür auch?", ar: "هل تذكرتي صالحة لذلك أيضاً؟" },
           { speaker: "Mitarbeiter", de: "Ja, bei Verspätung ist die Zugbindung aufgehoben.", ar: "نعم، عند التأخير يُلغى التقيد بقطار محدد." }
         ]
+      },
+      {
+        de: "Reklamation im Elektronikgeschäft",
+        ar: "تقديم شكوى أو استبدال منتج في متجر إلكترونيات",
+        lines: [
+          { speaker: "Kunde", de: "Guten Tag, ich habe diesen Kopfhörer gestern gekauft, aber er lädt nicht.", ar: "مرحباً، اشتريت هذه السماعة أمس لكنها لا تشحن." },
+          { speaker: "Verkäufer", de: "Haben Sie den Kassenbon dabei?", ar: "هل لديك إيصال الدفع؟" },
+          { speaker: "Kunde", de: "Ja, hier ist er. Ich möchte ihn gern umtauschen.", ar: "نعم، تفضل. أود استبدالها." }
+        ]
+      },
+      {
+        de: "Termin verschieben am Telefon",
+        ar: "تأجيل موعد عبر الهاتف بأسلوب مهذب",
+        lines: [
+          { speaker: "Anrufer", de: "Guten Tag, ich habe morgen um 11 Uhr einen Termin, aber ich muss ihn leider verschieben.", ar: "مرحباً، لدي موعد غداً الساعة 11، لكن للأسف يجب أن أؤجله." },
+          { speaker: "Sekretariat", de: "Kein Problem. Passt es Ihnen am Donnerstag um 14:30 Uhr?", ar: "لا مشكلة. هل يناسبكم يوم الخميس الساعة 14:30؟" },
+          { speaker: "Anrufer", de: "Ja, das passt sehr gut. Vielen Dank!", ar: "نعم، هذا مناسب جداً. شكراً جزيلاً!" }
+        ]
       }
     ],
     stories: [
@@ -189,11 +304,23 @@ window.DEUTSCHPRO_DATA = {
         de: "Ein Bewerbungsgespräch in Frankfurt",
         ar: "مقابلة عمل في فرانكفورت",
         text: "Letzte Woche hatte Omar ein Vorstellungsgespräch in Frankfurt. Er ist früh aufgestanden und pünktlich angekommen. Während des Gesprächs hat er über seine bisherigen Erfahrungen gesprochen und Fragen zum Team gestellt. Am nächsten Tag kam die positive Zusage."
+      },
+      {
+        de: "Ausflug in den Schwarzwald",
+        ar: "رحلة إلى الغابة السوداء",
+        text: "Im letzten Urlaub sind wir in den Schwarzwald gefahren. Morgens war die Luft frisch und klar. Wir sind zwei Stunden gewandert und haben danach in einer Hütte Kuchen gegessen. Es war ein unvergesslicher Tag."
+      },
+      {
+        de: "Neue Nachbarn im Haus",
+        ar: "جيران جدد في المبنى",
+        text: "Seit einem Monat wohnen junge Familien im Nachbarhaus. Am Samstag haben sie sich bei allen vorgestellt. Alle haben sich gefreut und gemeinsam Kaffee getrunken. So entsteht schnell eine gute Nachbarschaft."
       }
     ],
     events: [
       { de: "Dienstag 16:00: Zahnarzttermin zur Kontrolle.", ar: "الثلاثاء 16:00: موعد طبيب الأسنان للفحص." },
-      { de: "Donnerstag 19:00: Gemeinsames Abendessen mit Freunden.", ar: "الخميس 19:00: عشاء جماعي مع الأصدقاء." }
+      { de: "Donnerstag 19:00: Gemeinsames Abendessen mit Freunden.", ar: "الخميس 19:00: عشاء جماعي مع الأصدقاء." },
+      { de: "Samstag 14:00: Sprachprüfung A2 vorbereiten.", ar: "السبت 14:00: التحضير لامتحان اللغة A2." },
+      { de: "Montag 17:30: Briefe und E-Mails auf Deutsch schreiben.", ar: "الاثنين 17:30: كتابة رسائل وإيميلات بالألمانية." }
     ],
     exercises: [
       {
@@ -207,89 +334,6 @@ window.DEUTSCHPRO_DATA = {
         ar: "اختر ترتيب الفعل الصحيح في جملة weil",
         options: ["arbeiten", "arbeite", "gearbeitet"],
         answer: 0
-      }
-    ]
-  },
-
-  B1: {
-    lessons: [
-      {
-        de: "01. Konjunktiv II: Wünsche, Ratschläge & Irrealis (صيغة التمني والشرط)",
-        ar: "würde + Infinitiv، الأفعال الشاذة، وجمل wenn غير الواقعية",
-        explanation:
-          "نستخدم Konjunktiv II للتعبير عن أمنية أو نصيحة أو افتراض مخالف للواقع: Wenn ich mehr Zeit hätte, würde ich öfter verreisen. مع الأفعال الشاذة: sein -> wäre، haben -> hätte، können -> könnte، müssen -> müsste، wissen -> wüsste."
       },
       {
-        de: "02. Passiv (Vorgangspassiv & Zustandspassiv) (المبني للمجهول)",
-        ar: "werden + Partizip II للحدث المستمر/المتكرر و sein + Partizip II للنتيجة",
-        explanation:
-          "Vorgangspassiv يركز على الفعل نفسه: Das Formular wird online ausgefüllt (يتم تعبئة الاستمارة إلكترونياً). Zustandspassiv يركز على الحالة الناتجة: Das Formular ist bereits ausgefüllt (الاستمارة معبأة بالفعل)."
-      },
-      {
-        de: "03. Relativsätze mit Präpositionen & Relativpronomen (جمل الوصل المتقدمة)",
-        ar: "استخدام حروف الجر داخل جمل الوصل (mit dem, für die, auf den)",
-        explanation:
-          "إذا كان الفعل أو الصفة في جملة الوصل يطلب حرف جر، يأتي حرف الجر قبل ضمير الوصل مباشرة: Das ist der Kollege, mit dem ich zusammenarbeite. وتُطابق حالة ضمير الوصل حرف الجر وسياق الجملة الفرعية."
-      },
-      {
-        de: "04. Zweiteilige Konnektoren (أدوات الربط الثنائية)",
-        ar: "sowohl ... als auch، entweder ... oder، weder ... noch، nicht nur ... sondern auch",
-        explanation:
-          "تُستخدم لربط فكرتين أو عنصرين متوازيين بأسلوب فصيح ومناسب لمستوى B1 والكتابة والمحادثة: Er spricht nicht nur Deutsch, sondern auch Englisch und Arabisch. / Weder heute noch morgen habe ich Zeit."
-      },
-      {
-        de: "05. Partizip I & Partizip II als Adjektive (اسم الفاعل واسم المفعول كصفات)",
-        ar: "تحويل الأفعال إلى صفات مسبوقة بأداة مع نهايات الصفة",
-        explanation:
-          "Partizip I يتكون بإضافة -d إلى المصدر ويدل على الاستمرار أو الفاعل: ein lachendes Kind (طفل يضحك). Partizip II يدل على وقوع الفعل: ein gut geschriebener Text (نص مكتوب جيداً)."
-      },
-      {
-        de: "06. Verben mit Präpositionen & Präpositionaladverbien (الأفعال بحروف الجر)",
-        ar: "warten auf + Akk، sich freuen über/auf + Akk، sprechen über + Akk، و da-/wo- معها",
-        explanation:
-          "كثير من أفعال B1 ترتبط بحرف جر ثابت: sich interessieren für، sich vorbereiten auf، teilnehmen an + Dat. وللإشارة إلى شيء غير عاقل نستخدم da(r) + حرف الجر (darauf freue ich mich)، وللسؤال نستخدم wo(r) + حرف الجر (worauf wartest du?)."
-      }
-    ],
-    vocabulary: [
-      { de: "Gesellschaft & Medien: die Meinungsfreiheit, die Quelle, objektiv, kritisch hinterfragen", ar: "المجتمع والإعلام: حرية الرأي، المصدر، موضوعي، يشكك نقدياً" },
-      { de: "Wirtschaft & Arbeit: die Weiterbildung, die Teamarbeit, die Verantwortung übernehmen", ar: "الاقتصاد والعمل: التعليم المستمر، العمل الجماعي، تحمل المسؤولية" },
-      { de: "Argumentation: einerseits ... andererseits, meiner Ansicht nach, im Gegensatz dazu", ar: "الحجاج والنقاش: من ناحية ... ومن ناحية أخرى، برأيي، وعلى النقيض من ذلك" }
-    ],
-    dialogues: [
-      {
-        de: "Studium oder Ausbildung nach der Schule?",
-        ar: "حوار حول الدراسة الجامعية أم التكوين المهني",
-        lines: [
-          { speaker: "Lukas", de: "Eine duale Ausbildung bietet sofortige Praxiserfahrung und ein eigenes Gehalt.", ar: "التكوين المهني المزدوج يوفر خبرة عملية فورية وراتباً خاصاً." },
-          { speaker: "Nora", de: "Das stimmt, aber ein Studium eröffnet oft breitere theoretische Grundlagen und Karrierewege.", ar: "هذا صحيح، لكن الدراسة الجامعية تفتح غالباً أسساً نظرية أوسع ومسارات مهنية متنوعة." },
-          { speaker: "Lukas", de: "Es hängt stark von den eigenen Stärken und Zielen ab.", ar: "الأمر يعتمد بشكل كبير على نقاط القوة والأهداف الشخصية." }
-        ]
-      }
-    ],
-    stories: [
-      {
-        de: "Die Entscheidung für ein Auslandssemester",
-        ar: "قرار قضاء فصل دراسي في الخارج",
-        text: "Monatelang überlegte Sofia, ob sie ein Semester im Ausland verbringen sollte. Sie hatte Bedenken wegen der Sprache und der Kosten. Schließlich wagte sie den Schritt, verbesserte ihr Deutsch im Alltag spürbar und lernte Menschen aus aller Welt kennen."
-      }
-    ],
-    events: [
-      { de: "Freitag 17:00: Schreibwerkstatt — Stellungnahme verfassen.", ar: "الجمعة 17:00: ورشة كتابة — صياغة رأي وموقف." },
-      { de: "Sonntag 16:00: Simulation der mündlichen B1-Prüfung.", ar: "الأحد 16:00: محاكاة الامتحان الشفهي لمستوى B1." }
-    ],
-    exercises: [
-      {
-        de: "Wenn ich in Deutschland lebte, ___ ich besser Deutsch sprechen.",
-        ar: "اختر صيغة Konjunktiv II المناسبة",
-        options: ["werde", "würde", "wurde"],
-        answer: 1
-      },
-      {
-        de: "Das ist die Kollegin, ___ ich gestern geholfen habe.",
-        ar: "اختر ضمير الوصل المناسب لفعل helfen (Dativ) مع مؤنث",
-        options: ["die", "der", "den"],
-        answer: 1
-      }
-    ]
-  }
-};
+        de: "Wir freuen ___ auf das Wochenende.",
