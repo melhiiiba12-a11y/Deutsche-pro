@@ -33,29 +33,55 @@ workflows:
             return null;
           }
           const mainAct = findMainActivity("android/app/src/main/java");
-          const html = fs.existsSync("www/index.html") ? fs.readFileSync("www/index.html", "utf8") : "<h1>DeutschPro</h1>";
+          const assetsDir = "android/app/src/main/assets";
+          fs.mkdirSync(assetsDir, { recursive: true });
+
+          const html = fs.existsSync("www/index.html") ? fs.readFileSync("www/index.html", "utf8") : "<!DOCTYPE html><html><head><meta charset=\"UTF-8\"></head><body><div id=\"app\"></div></body></html>";
           const css = fs.existsSync("www/styles.css") ? fs.readFileSync("www/styles.css", "utf8") : "";
           const dataJs = fs.existsSync("www/data.js") ? fs.readFileSync("www/data.js", "utf8") : "";
           const appJs = fs.existsSync("www/app.js") ? fs.readFileSync("www/app.js", "utf8") : "";
+
           let bundled = html
             .replace(/<link[^>]*href=["\x27]?\.?\/?styles\.css["\x27]?[^>]*>/gi, "<style>" + css + "</style>")
             .replace(/<script[^>]*src=["\x27]?\.?\/?data\.js["\x27]?[^>]*><\/script>/gi, "<script>" + dataJs + "</script>")
             .replace(/<script[^>]*src=["\x27]?\.?\/?app\.js["\x27]?[^>]*><\/script>/gi, "<script>" + appJs + "</script>");
+
           if (!bundled.includes("<style>")) {
-            bundled = bundled.replace("</head>", "<style>" + css + "</style></head>");
+            bundled = bundled.includes("</head>")
+              ? bundled.replace("</head>", "<style>" + css + "</style></head>")
+              : "<style>" + css + "</style>" + bundled;
           }
           if (bundled.includes("</body>")) {
             bundled = bundled.replace("</body>", "<script>" + dataJs + "\n" + appJs + "</script></body>");
           } else {
             bundled += "<script>" + dataJs + "\n" + appJs + "</script>";
           }
-          const lines = [
+
+          fs.writeFileSync(path.join(assetsDir, "deutschpro_bundle.html"), bundled, "utf8");
+
+          const javaLines = [
             "package com.deutschpro.app;",
             "import android.os.Bundle;",
             "import android.webkit.WebSettings;",
             "import android.webkit.WebView;",
             "import com.getcapacitor.BridgeActivity;",
+            "import java.io.ByteArrayOutputStream;",
+            "import java.io.InputStream;",
+            "import java.nio.charset.StandardCharsets;",
             "public class MainActivity extends BridgeActivity {",
+            "  private String readAssetString(String fileName) {",
+            "    try (InputStream is = getAssets().open(fileName)) {",
+            "      ByteArrayOutputStream out = new ByteArrayOutputStream();",
+            "      byte[] buf = new byte[8192];",
+            "      int len;",
+            "      while ((len = is.read(buf)) != -1) {",
+            "        out.write(buf, 0, len);",
+            "      }",
+            "      return out.toString(StandardCharsets.UTF_8.name());",
+            "    } catch (Exception e) {",
+            "      return \"<h1>DeutschPro</h1><p>Error loading content.</p>\";",
+            "    }",
+            "  }",
             "  @Override",
             "  public void onCreate(Bundle savedInstanceState) {",
             "    super.onCreate(savedInstanceState);",
@@ -63,12 +89,12 @@ workflows:
             "    WebSettings settings = webView.getSettings();",
             "    settings.setJavaScriptEnabled(true);",
             "    settings.setDomStorageEnabled(true);",
-            "    String pageHtml = " + JSON.stringify(bundled) + ";",
+            "    String pageHtml = readAssetString(\"deutschpro_bundle.html\");",
             "    webView.loadDataWithBaseURL(\"https://deutschpro.local/\", pageHtml, \"text/html\", \"UTF-8\", null);",
             "  }",
             "}"
           ];
-          fs.writeFileSync(mainAct, lines.join("\n"), "utf8");
+          fs.writeFileSync(mainAct, javaLines.join("\n"), "utf8");
           '
       - name: Build Debug APK
         script: |
